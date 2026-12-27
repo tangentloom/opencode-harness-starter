@@ -1,0 +1,8 @@
+# Keep text files LF so shell scripts work on Ubuntu and Unraid.
+* text=auto eol=lf
+*.sh text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary

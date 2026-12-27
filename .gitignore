@@ -1,0 +1,60 @@
+# Secrets and local credentials - never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.csr
+secrets.yaml
+secrets.yml
+secrets.json
+secrets.env
+secrets/
+auth.json
+docs/access.local.md
+*.local.md
+*.local.json
+*.local.jsonc
+opencode.local.json
+opencode.local.jsonc
+
+# Runtimes and build output
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+target/
+
+# Model weights and local databases - keep out of git
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs, archives and OS clutter
+*.log
+*.tmp
+*.zip
+*.tar
+*.tar.gz
+.DS_Store
+Thumbs.db
+
+# Tool caches
+.glep/
+.opencode/cache/
